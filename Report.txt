@@ -1,0 +1,15 @@
+-Overview and implementation:
+	The game is supposed to be a super basic 2D shooter. Both players are squares, and the bullets are circles.
+	The NetworkManager creates instances of the player prefab upon pressing the "Host" and "Join" buttons.
+	The player prefabs are assigned to each player correctly using the ownership RPC.
+	The chat window is made available upon creation of the player, and is correctly synced between the instances.
+	The player's positions upon being shot and being spawned aren't set up on purpose, since they're not withing the scope of showcasing networking.
+	
+-Challenges:
+	Since this is my third time making this assignment (I lost the last two upon moving back and forth to my home country),
+	there wasn't much new I learned specifically this time. But thanks to this assignment, I used the NGO for the first time.
+	Before this assignment, I always used Steamworks and it's Unity library to do networking.
+
+-Things I learned:
+	Because I didn't leave all the logic to a library like Steamworks this time, I now have a way better idea about what's happening in the background.
+	The assignment inspired me to explore how I can make a co-op game that runs with NGO and handles the non-local connections with Steamworks.
